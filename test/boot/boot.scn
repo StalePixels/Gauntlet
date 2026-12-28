@@ -1,0 +1,10 @@
+# GAUNTLET is the full path of this project.
+# The start-up: the NEX finds the original beside it and shows the loading screen.
+put $GAUNTLET/build/release/Gauntlet.nex /gaunt/Gauntlet.nex
+put $GAUNTLET/original/Gauntlet.dsk /gaunt/Gauntlet.dsk
+autostart .cd "/gaunt"
+autostart .nexload Gauntlet.nex
+no-network
+mame -nothrottle
+layer2 18 end
+seconds 19

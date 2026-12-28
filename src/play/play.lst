@@ -1,0 +1,5 @@
+far.c
+../rules/pass.c
+../rules/players.c
+../rules/monsters.c
+../rules/shots.c

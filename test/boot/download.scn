@@ -1,0 +1,10 @@
+# GAUNTLET is the full path of this project.
+# With no original on the card, the start-up downloads it from the server in
+# game.cfg and saves it. At real speed, as any test with a network.
+put $GAUNTLET/build/release/Gauntlet.nex /gaunt/Gauntlet.nex
+autostart .cd "/gaunt"
+autostart .nexload Gauntlet.nex
+live cdn.nextbestnetwork.com
+check /gaunt/Gauntlet.dsk $GAUNTLET/original/Gauntlet.dsk
+layer2 44 end
+seconds 45

@@ -71,6 +71,7 @@ static void picture_show(void)
     ZXN_NEXTREG(REG_CLIP_WINDOW_LAYER_2, 255);
     ZXN_NEXTREG(REG_CLIP_WINDOW_LAYER_2, 0);
     ZXN_NEXTREG(REG_CLIP_WINDOW_LAYER_2, 191);
+    ZXN_NEXTREG(REG_SPRITE_LAYER_SYSTEM, 0x10);  /* the text in front of the picture */
     ZXN_NEXTREG(REG_DISPLAY_CONTROL, 0x80);
 }
 

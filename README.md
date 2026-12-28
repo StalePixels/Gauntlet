@@ -4,6 +4,16 @@ A mod for the ZX Spectrum Next of the Spectrum game Gauntlet, by Gremlin Graphic
 
 <img src="docs/screenshots/title.png" width="256" height="192" alt="The loading screen"> <img src="docs/screenshots/demons.png" width="256" height="192" alt="The Valkyrie and the Elf fight demons near an exit"> <img src="docs/screenshots/ghosts.png" width="256" height="192" alt="Ghosts and grunts come out of their generators">
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Gauntlet Enhancer](https://spun.nextbestnetwork.com/catalogue/g9jt82). On a Next with SPUN:
+
+```
+.spun get g9jt82
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/g9jt82/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/gauntlet](https://www.stalepixels.com/dev/spooge/gauntlet/).
+
 ## Start it
 
 Open `Gauntlet.nex` in the NextZXOS Browser. The first run downloads the original disk image through the Next's WiFi and saves it as `Gauntlet.dsk`, beside the NEX. Later runs need no network. You can also put the file there yourself: the Spectrum +3 disk, 174848 bytes, CRC32 `30F6477A`. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
